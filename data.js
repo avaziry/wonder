@@ -1,8 +1,187 @@
 window.POTIONS = [
- {id:'dark-matter',followup:'The black hole sends you a thank-you letter. What does it say, and what unexpected side effect has your experiment produced?',activity:'The Bureau of Vanishing Annoyances',max:1,name:'Dark Matter Distillate',symbol:'✦',color:'#bd9ddf',flavor:'Rich dark chocolate',science:'The Department hypothesizes that invisible cocoa accounts for most of the mass of a chocolate lover’s universe. Funding is pending.',ingredients:'Camino dark hot chocolate, Lindt dark chocolate, marshmallows; add milk.',brew:['Warm about 200–250 mL milk without boiling.','Whisk in the cocoa mix and chocolate until melted.','Summon the Wand of Hidden Constellations, stir, then add marshmallows.'],question:'A black hole has appeared in the laboratory. Instead of absorbing matter, it absorbs one mildly annoying thing from the universe. What should we feed it first?',choices:['Monday mornings','Unanswered emails','Cold toes','The last five minutes of a workout','Something of my own']},
- {id:'pink-moon',followup:'Name your moon, invent its national sport, and tell us what an ordinary Tuesday looks like there.',activity:'Found a lunar civilization',max:1,name:'The Pink Side of the Moon',symbol:'☾',color:'#f3a9cc',flavor:'Strawberry white chocolate',science:'Moon dust was found to contain zero strawberries. The Department has decided to correct this oversight.',ingredients:'Lindt white chocolate, crushed freeze-dried strawberries, marshmallows; add milk.',brew:['Gently warm about 200–250 mL milk and melt the white chocolate.','Remove from heat and whisk in the strawberry powder gradually.','Finish with marshmallows. Do not boil.'],question:'You are appointed ruler of a tiny pink moon for one week. What absurd law will you introduce, and what is the national sport?',choices:['Mandatory afternoon naps','All buildings must have slides','Every argument ends with a dance-off','Everyone gets a personal cloud','I have a better law']},
- {id:'liquid-luck',followup:'What three things are in your luggage, and what completely unexpected passenger sits next to you?',activity:'The railway of impossible destinations',max:1,name:'Liquid Luck',symbol:'✧',color:'#f0ca83',flavor:'Salted caramel chocolate',science:'A double-blind trial was abandoned when both researchers became suspiciously lucky and found extra chocolate.',ingredients:'Starbucks salted caramel hot chocolate, Lindt white chocolate if desired, marshmallows; add milk as directed.',brew:['Prepare the caramel mix according to its package.','Melt any added chocolate into the warm drink.','Stir with the wand and crown with marshmallows.'],question:'A railway ticket appears in your pocket. The train goes to an experience, not a place. Where will you go, and what will you take?',choices:['The best day that has not happened yet','A universe in which we are pirates','A weekend in a town of talking animals','A completely random adventure']},
- {id:'shire',followup:'Who are your four guests? What is on the menu, and what ridiculous incident interrupts dinner?',activity:'The extraordinary dinner party',name:'An Evening in the Shire',symbol:'❧',color:'#b8d69c',flavor:'Cozy milk chocolate',science:'The Hobbit Committee recommends a second breakfast and a statistically generous cocoa break.',ingredients:'Camino milk hot chocolate, cinnamon if included, marshmallows; add milk.',brew:['Warm milk and whisk in the cocoa.','Add the cinnamon if your jar contains it.','Stir gently and add marshmallows. Find a comfortable seat.'],question:'You have a cottage in the Shire and four dinner invitations. Invite anyone, real or fictional. Who cooks, who tells stories, and who causes the most chaos?',choices:['A wizard who is late for everything','A dragon with good manners','A time traveller who spoils the ending','A hobbit who brings dessert']},
- {id:'nebula',followup:'Describe a day in this universe. What would a physicist there find completely normal that would astonish us?',activity:'Rewrite the laws of the cosmos',max:1,name:'The Purple Nebula',symbol:'✵',color:'#c6a5ff',flavor:'Blueberry & lavender white chocolate',science:'The Department’s new spectroscopy method is called “looking at the cup and hoping.” Peer review has been postponed.',ingredients:'Lindt white chocolate, crushed freeze-dried blueberries, culinary lavender, marshmallows; add milk.',brew:['Remove the separately packed lavender. Steep a tiny amount in about 200–250 mL warm milk for 3–5 minutes, then strain.','Melt white chocolate in the milk. Remove from heat and whisk in blueberry powder.','Add marshmallows. Keep below boiling.'],question:'Invent one physical law for a new universe. How would ordinary life change if your law were true?',choices:['Gravity switches off when nobody is watching','Compliments reduce mass','Time pauses during a good joke','Clouds are solid on Tuesdays','An original law of my own']},
- {id:'comfort',followup:'Choose your weather, invent one impossible property, and give your little universe a name.',activity:'Build a pocket universe',name:'Quantum Comfort',symbol:'⚛',color:'#efc3aa',flavor:'Creamy milk chocolate & marshmallows',science:'Comfort exists in a superposition of blankets and cocoa until observed. Repeated observations are encouraged.',ingredients:'Camino milk hot chocolate, chocolate shavings, marshmallows; add milk.',brew:['Warm the milk and dissolve the chocolate mix.','Stir in the shavings until melted.','Add marshmallows and allow the comfort field to stabilize.'],question:'Design a pocket universe that opens for one hour each evening. What five things live inside it, and what is its impossible feature?',choices:['A fireplace that tells stories','An infinite bookshelf','A window to another planet','A bed made of clouds','A bottomless cocoa mug','A piano that plays dreams','A teleportation door','A blanket that remembers hugs'],max:5}
+  {
+    "id": "dark-matter",
+    "name": "Dark Matter Distillate",
+    "symbol": "✦",
+    "color": "#bd9ddf",
+    "activity": "The Library of Impossible Doors",
+    "question": "Four doors appear in an infinite library. Each leads somewhere the Institute insists cannot exist. Which door would you open?",
+    "choices": [
+      "A library containing every book that will ever be written",
+      "A room where imaginary creatures become real",
+      "A civilization that has never discovered time",
+      "A mirror that lets you step into your dreams"
+    ],
+    "followup": "What is the first thing you do on the other side? What souvenir do you bring back?",
+    "max": 1,
+    "science": "The Department has found that 95% of its missing research funding is invisible. Dark matter is the leading suspect."
+  },
+  {
+    "id": "pink-moon",
+    "name": "The Pink Side of the Moon",
+    "symbol": "☾",
+    "color": "#f3a9cc",
+    "activity": "Found a civilization on the moon",
+    "question": "You inherit a tiny pink moon, with a population of unusually cooperative aliens. The constitution is yours to invent. Which law goes first?",
+    "choices": [
+      "Every argument ends in a dance-off",
+      "All buildings must have slides",
+      "Everyone gets a personal cloud",
+      "There is a public holiday whenever someone discovers something wonderful",
+      "A law of my own invention"
+    ],
+    "followup": "Name your moon, invent its national sport, and describe three ways that life differs from Earth.",
+    "max": 1,
+    "science": "The lunar expedition has returned with no useful data, but a very promising colour palette."
+  },
+  {
+    "id": "liquid-luck",
+    "name": "Liquid Luck",
+    "symbol": "✧",
+    "color": "#f0ca83",
+    "activity": "The railway of impossible destinations",
+    "question": "A mysterious railway station appears outside your house. Its trains travel to experiences rather than places. One ticket, four departures. Which train do you board?",
+    "choices": [
+      "The best day that has not happened yet",
+      "A childhood day you have completely forgotten",
+      "An adventure with no planned destination",
+      "A day in an alternate version of your life"
+    ],
+    "followup": "What three things are in your suitcase, and who or what unexpectedly occupies the seat beside you?",
+    "max": 1,
+    "science": "The Department attempted to measure luck. The measuring instrument won a raffle and immediately resigned."
+  },
+  {
+    "id": "shire",
+    "name": "An Evening in the Shire",
+    "symbol": "❧",
+    "color": "#b8d69c",
+    "activity": "An extraordinary dinner party",
+    "question": "You inherit a cottage in the Shire and four dinner invitations. Anyone from any fictional or historical universe may attend. What sort of dinner is it?",
+    "choices": [
+      "A dinner that turns into a quest",
+      "A dinner where every guest brings a magical object",
+      "A dinner with an impossible menu",
+      "A dinner where the guests must solve a ridiculous mystery"
+    ],
+    "followup": "Who are your four guests? What do you serve? Which guest causes the most chaos, and how?",
+    "max": 1,
+    "science": "The Hobbit Committee recommends second breakfast and a statistically generous number of cozy evenings."
+  },
+  {
+    "id": "nebula",
+    "name": "The Purple Nebula",
+    "symbol": "✵",
+    "color": "#c6a5ff",
+    "activity": "Rewrite the laws of the cosmos",
+    "question": "The Institute has discovered a universe in which one physical law has been replaced by something delightfully absurd. Choose a starting point or invent a law.",
+    "choices": [
+      "Gravity only works when someone thinks about it",
+      "Compliments reduce mass",
+      "Time pauses during a good joke",
+      "Clouds are solid on Tuesdays",
+      "An entirely original law"
+    ],
+    "followup": "Describe one ordinary day under your new law. What does a physicist find completely normal that would astonish us?",
+    "max": 1,
+    "science": "The Department’s new spectroscopy technique is called “looking at the universe and hoping.” Peer review has been postponed."
+  },
+  {
+    "id": "comfort",
+    "name": "Quantum Comfort",
+    "symbol": "⚛",
+    "color": "#efc3aa",
+    "activity": "Design your pocket universe",
+    "question": "A pocket universe opens for exactly one hour every evening. Nobody else can enter unless invited. Choose up to five extraordinary objects, then decide its weather.",
+    "choices": [
+      "An infinite bookshelf",
+      "A fireplace that tells stories",
+      "A talking cat",
+      "A window to another planet",
+      "A bottomless hot chocolate mug",
+      "A bed made of clouds",
+      "A teleportation door",
+      "A piano that plays your dreams",
+      "A blanket that remembers hugs"
+    ],
+    "followup": "Name your universe and invent one magical property. What happens when you open its door?",
+    "max": 5,
+    "science": "Comfort exists in a superposition of blankets and cocoa until observed. Repeated observations are encouraged.",
+    "weather": [
+      "Gentle snowfall",
+      "Endless golden sunset",
+      "Warm summer rain",
+      "Northern lights every night",
+      "A weather of my own invention"
+    ]
+  }
 ];
+window.WONDER_LEGACY_ADVENTURES = {
+  "dark-matter": {
+    "question": "A black hole has appeared in the laboratory. Instead of absorbing matter, it absorbs one mildly annoying thing from the universe. What should we feed it first?",
+    "followup": "The black hole sends you a thank-you letter. What does it say, and what unexpected side effect has your experiment produced?",
+    "choices": [
+      "Monday mornings",
+      "Unanswered emails",
+      "Cold toes",
+      "The last five minutes of a workout",
+      "Something of my own"
+    ]
+  },
+  "pink-moon": {
+    "question": "You are appointed ruler of a tiny pink moon for one week. What absurd law will you introduce, and what is the national sport?",
+    "followup": "Name your moon, invent its national sport, and tell us what an ordinary Tuesday looks like there.",
+    "choices": [
+      "Mandatory afternoon naps",
+      "All buildings must have slides",
+      "Every argument ends with a dance-off",
+      "Everyone gets a personal cloud",
+      "I have a better law"
+    ]
+  },
+  "liquid-luck": {
+    "question": "A railway ticket appears in your pocket. The train goes to an experience, not a place. Where will you go, and what will you take?",
+    "followup": "What three things are in your luggage, and what completely unexpected passenger sits next to you?",
+    "choices": [
+      "The best day that has not happened yet",
+      "A universe in which we are pirates",
+      "A weekend in a town of talking animals",
+      "A completely random adventure"
+    ]
+  },
+  "shire": {
+    "question": "You have a cottage in the Shire and four dinner invitations. Invite anyone, real or fictional. Who cooks, who tells stories, and who causes the most chaos?",
+    "followup": "Who are your four guests? What is on the menu, and what ridiculous incident interrupts dinner?",
+    "choices": [
+      "A wizard who is late for everything",
+      "A dragon with good manners",
+      "A time traveller who spoils the ending",
+      "A hobbit who brings dessert"
+    ]
+  },
+  "nebula": {
+    "question": "Invent one physical law for a new universe. How would ordinary life change if your law were true?",
+    "followup": "Describe a day in this universe. What would a physicist there find completely normal that would astonish us?",
+    "choices": [
+      "Gravity switches off when nobody is watching",
+      "Compliments reduce mass",
+      "Time pauses during a good joke",
+      "Clouds are solid on Tuesdays",
+      "An original law of my own"
+    ]
+  },
+  "comfort": {
+    "question": "Design a pocket universe that opens for one hour each evening. What five things live inside it, and what is its impossible feature?",
+    "followup": "Choose your weather, invent one impossible property, and give your little universe a name.",
+    "choices": [
+      "A fireplace that tells stories",
+      "An infinite bookshelf",
+      "A window to another planet",
+      "A bed made of clouds",
+      "A bottomless cocoa mug",
+      "A piano that plays dreams",
+      "A teleportation door",
+      "A blanket that remembers hugs"
+    ]
+  }
+};
