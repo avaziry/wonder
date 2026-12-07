@@ -14,7 +14,7 @@ window.POTIONS = [
     ],
     "followup": "What is the first thing you do on the other side? What souvenir do you bring back?",
     "max": 1,
-    "science": "The Department has found that 95% of its missing research funding is invisible. Dark matter is the leading suspect."
+    "science": "Not everything that shapes a universe can be seen. Perhaps its most extraordinary mysteries lie just beyond the things we know how to observe."
   },
   {
     "id": "pink-moon",
@@ -32,7 +32,7 @@ window.POTIONS = [
     ],
     "followup": "Name your moon, invent its national sport, and describe three ways that life differs from Earth.",
     "max": 1,
-    "science": "The lunar expedition has returned with no useful data, but a very promising colour palette."
+    "science": "Beyond the familiar face of the Moon lies a world that has never been imagined. Tonight, its first laws, its stories and its wonders are yours to invent."
   },
   {
     "id": "liquid-luck",
@@ -49,7 +49,7 @@ window.POTIONS = [
     ],
     "followup": "What three things are in your suitcase, and who or what unexpectedly occupies the seat beside you?",
     "max": 1,
-    "science": "The Department attempted to measure luck. The measuring instrument won a raffle and immediately resigned."
+    "science": "Every choice leaves a thousand unwritten adventures behind. Somewhere, a train is waiting to take you into one of them."
   },
   {
     "id": "shire",
@@ -66,7 +66,7 @@ window.POTIONS = [
     ],
     "followup": "Who are your four guests? What do you serve? Which guest causes the most chaos, and how?",
     "max": 1,
-    "science": "The Hobbit Committee recommends second breakfast and a statistically generous number of cozy evenings."
+    "science": "Even the greatest adventures need a place where the fire is warm, the table is full, and time has nowhere else to be."
   },
   {
     "id": "nebula",
@@ -84,7 +84,7 @@ window.POTIONS = [
     ],
     "followup": "Describe one ordinary day under your new law. What does a physicist find completely normal that would astonish us?",
     "max": 1,
-    "science": "The Department’s new spectroscopy technique is called “looking at the universe and hoping.” Peer review has been postponed."
+    "science": "Somewhere beyond the stars, there may be a universe where our impossible is their ordinary. Imagine what wonder might mean to those who live there."
   },
   {
     "id": "comfort",
@@ -106,7 +106,7 @@ window.POTIONS = [
     ],
     "followup": "Name your universe and invent one magical property. What happens when you open its door?",
     "max": 5,
-    "science": "Comfort exists in a superposition of blankets and cocoa until observed. Repeated observations are encouraged.",
+    "science": "Imagine a universe no larger than an evening, where the outside world grows quiet and even time agrees to move a little more slowly.",
     "weather": [
       "Gentle snowfall",
       "Endless golden sunset",
